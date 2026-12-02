@@ -1,0 +1,22 @@
+# Secrets
+.env
+**/.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Flutter / Dart / Android builds
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+**/.gradle/
+
+# IDE & OS clutter
+.idea/
+.DS_Store
